@@ -1,0 +1,5 @@
+1- devuelve el tipo de datos string y null
+2- es necesario ´por que el prompt siempre devuelve en string aunque el usuario escriba un numero
+3- se contatena los caracteres y no se suman
+4- 53 se contatena
+5- prompt() - alert() - confirm()
